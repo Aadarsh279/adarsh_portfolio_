@@ -21,7 +21,7 @@ const Navbar = () => {
       className="fixed top-0 left-0 right-0 z-[100] px-6 py-8 flex justify-between items-center mix-blend-difference"
     >
       <Link href="/" className="text-white font-bold text-2xl tracking-tighter hover:opacity-80 transition-opacity">
-        ADARSH.
+        Adarsh A S
       </Link>
 
       <div className="hidden md:flex gap-8 text-sm font-medium text-white/80">
